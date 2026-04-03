@@ -32,9 +32,9 @@ public class Ninth {
 
         System.out.println("Масив складається з: ");
         for (int i = 0; i < numbers.length; i++) {
-            System.out.print(numbers[i] + "");
-            System.out.println();
+            System.out.print(numbers[i] + ", ");
         }
+        System.out.println();
 
         for (int i = 0; i < numbers.length; i++){
             res += numbers[i];
