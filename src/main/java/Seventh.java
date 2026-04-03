@@ -1,3 +1,4 @@
+import javax.xml.transform.Source;
 import java.util.Random;
 import java.util.Scanner;
 
@@ -18,8 +19,12 @@ public class Seventh {
             if (userNum == randomNum) {
                 System.out.println("Вітаю! Ви вгадали за " + count + " спроб!");
                 isGuessed = true;
-            } else if(Math.abs(randomNum - userNum) <= 5){
+            } else if(Math.abs(randomNum - userNum) <= 5) {
                 System.out.println("Майже, дуже тепло!");
+            } else if (randomNum - userNum > 0) {
+                System.out.println("Більше!");
+            } else if (randomNum - userNum < 0) {
+                System.out.println("Менше!");
             } else if(Math.abs(randomNum - userNum) <= 10){
                 System.out.println("Тепло!");
             } else if (Math.abs((randomNum - userNum)) >= 10) {

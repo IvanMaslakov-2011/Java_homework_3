@@ -5,38 +5,6 @@ public class Eleventh {
 
         boolean correctNum = false;
 
-//        while (!correctNum) {
-//            System.out.println("Введіть перше число (0-9): ");
-//            int a = sc.nextInt();
-//            correctNum = (a <= 9 && a >= 0);
-//
-//            System.out.println("Введіть друге число (0-9): ");
-//            int b = sc.nextInt();
-//            correctNum = (b <= 9 && b >= 0);
-//
-//            System.out.println("Введіть третє число (0-9): ");
-//            int c = sc.nextInt();
-//            correctNum = (c <= 9 && c >= 0);
-//
-//            System.out.println("Введіть четверте число (0-9): ");
-//            int d = sc.nextInt();
-//            correctNum = (d <= 9 && d >= 0);
-//
-//            System.out.println("Введіть п'яте число (0-9): ");
-//            int e = sc.nextInt();
-//            correctNum = (d <= 9 && d >= 0);
-//
-//            System.out.println("Введіть шосте число (0-9): ");
-//            int f = sc.nextInt();
-//            correctNum = (f <= 9 && f >= 0);
-//
-//            System.out.println("Введіть сьоме число (0-9): ");
-//            int g = sc.nextInt();
-//            correctNum = (f <= 9 && f >= 0);
-//        }
-//
-//        int [] numbers = {a, b, c, d, e, f, g};
-
         int[] numbers = new int[7];
 
         String[] names = {"перше", "друге", "третє", "четверте", "п'яте", "шосте", "сьоме"};
